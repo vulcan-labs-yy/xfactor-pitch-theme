@@ -58,6 +58,7 @@
         "announcement_yXNzjE": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "<strong>Pick any 7 FREE gifts worth RM179+</strong> | min spend RM1,500.",
             "link": "shopify://collections/all",
