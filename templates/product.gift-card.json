@@ -14,6 +14,7 @@
       "blocks": {
         "judge_me_reviews_review_snippet_widget_HbJgKE": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_snippet_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
           "settings": {
             "reviews_selection": "auto",
             "products": [],
@@ -1512,6 +1513,7 @@
         "group_CGDtyq",
         "spacer_CEDRpm"
       ],
+      "disabled": true,
       "custom_css": [
         "@media screen and (max-width: 767px) {.group-block-content.layout-panel-flex.layout-panel-flex--column.mobile-column > .text-block p {text-align: center !important; } .group-block-content.layout-panel-flex.layout-panel-flex--row.mobile-column {align-items: center; } .group-block-content.layout-panel-flex.layout-panel-flex--row.mobile-column .group-block .group-block-content {display: flex; align-items: center; }}"
       ],
@@ -1707,6 +1709,7 @@
         "text_h8CXU9",
         "text_4hWpPR"
       ],
+      "disabled": true,
       "name": "t:names.marquee_section",
       "settings": {
         "movement_direction": "normal",
@@ -2045,6 +2048,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "t:names.editorial",
       "settings": {
         "media_position": "left",
@@ -2185,6 +2189,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "t:names.editorial",
       "settings": {
         "media_position": "right",
@@ -2257,6 +2262,7 @@
       "block_order": [
         "spark_shoppable_video_r67KFy"
       ],
+      "disabled": true,
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -2300,6 +2306,7 @@
       "block_order": [
         "custom_liquid_PQcac6"
       ],
+      "disabled": true,
       "custom_css": [
         ".accordion.accordion--caret.border-style.spacing-style.accordion--dividers {padding-top: 20px;}",
         "@media screen and (min-width: 767px) {.accordion.accordion--caret.border-style.spacing-style.accordion--dividers {margin-inline: auto; max-width: 50vw; }}"
@@ -2349,6 +2356,7 @@
       "block_order": [
         "judge_me_reviews_review_widget_VMnGeD"
       ],
+      "disabled": true,
       "name": "Review Section",
       "settings": {
         "content_direction": "column",
@@ -2556,6 +2564,7 @@
       "block_order": [
         "text_wDwttE"
       ],
+      "disabled": true,
       "name": "t:names.product_recommendations",
       "settings": {
         "product": "{{ closest.product }}",
@@ -2578,6 +2587,7 @@
     },
     "1781781581865d0d3c": {
       "type": "_blocks",
+      "disabled": true,
       "settings": {
         "content_direction": "column",
         "vertical_on_mobile": true,
