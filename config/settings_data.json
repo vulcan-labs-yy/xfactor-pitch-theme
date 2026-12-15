@@ -161,7 +161,7 @@
       },
       "18019488916112149550": {
         "type": "shopify://apps/up-referrals/blocks/refup/6e9ea423-4db7-4e65-8a7b-a92d27629166",
-        "disabled": false,
+        "disabled": true,
         "settings": {}
       }
     },
