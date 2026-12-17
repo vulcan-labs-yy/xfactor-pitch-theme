@@ -116,10 +116,9 @@
         "announcement_bGezpi": {
           "type": "_announcement",
           "name": "t:names.announcement",
-          "disabled": true,
           "settings": {
-            "text": "✨🚀 <strong>New X'Factor Discovery Set </strong>— your essential routine, in <em>ONE</em> set 👛",
-            "link": "shopify://products/xfactor-discovery-set",
+            "text": "✨🚀 <strong>Advanced Anti-Aging Set + </strong>✨🚀<strong>Anti-Aging Duo </strong>— better skin at every age, made simpler👛👛",
+            "link": "shopify://products/xfactor-advanced-anti-aging-set-full-set",
             "font": "var(--font-body--family)",
             "font_size": "",
             "weight": "",
