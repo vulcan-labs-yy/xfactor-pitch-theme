@@ -337,5 +337,20 @@
       "default_title": "Default Title",
       "sticky_add_to_cart": "Quick add to cart bar"
     }
+  },
+  "shopify": {
+    "checkout": {
+      "payment": {
+        "subscription_agreement_cancelled": "subscription policy",
+        "purchase_options_cancellation_policy_label": "subscription policy"
+      },
+      "shop_policies": {
+        "subscription_policy": "subscription policy",
+        "purchase_options_cancellation_policy": "subscription policy"
+      }
+    },
+    "subscriptions": {
+      "cancellation_policy": "subscription policy"
+    }
   }
 }
