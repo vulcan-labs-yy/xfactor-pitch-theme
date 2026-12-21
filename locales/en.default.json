@@ -345,7 +345,7 @@
         "purchase_options_cancellation_policy_label": "subscription policy"
       },
       "shop_policies": {
-        "subscription_policy": "subscription policy",
+        "subscription_policy": "Subscription policy",
         "purchase_options_cancellation_policy": "subscription policy"
       }
     },
