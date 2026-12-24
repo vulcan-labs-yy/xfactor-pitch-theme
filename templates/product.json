@@ -419,11 +419,27 @@
                     }
                   },
                   "block_order": []
+                },
+                "koin_promotion_widget_brEmnn": {
+                  "type": "shopify://apps/koin/blocks/promotion_widget/02895843-ca31-4ee5-82a1-bfd81a36a58d",
+                  "settings": {
+                    "product": "{{closest.product}}",
+                    "form": "",
+                    "isStatic": false
+                  }
+                },
+                "koin_promotion_flow_cMnkyM": {
+                  "type": "shopify://apps/koin/blocks/promotion_flow/02895843-ca31-4ee5-82a1-bfd81a36a58d",
+                  "settings": {
+                    "program_id": ""
+                  }
                 }
               },
               "block_order": [
                 "variant_picker_TxX78g",
-                "buy_buttons_6p8c63"
+                "buy_buttons_6p8c63",
+                "koin_promotion_widget_brEmnn",
+                "koin_promotion_flow_cMnkyM"
               ]
             },
             "product_recommendations_D6pHKQ": {
