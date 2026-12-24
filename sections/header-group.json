@@ -73,6 +73,7 @@
         "announcement_JFXKJA": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "<em>Repeat</em> purchase? 🫶Remember to redeem your <strong>Reward</strong>🩷<strong> Points</strong> for <strong>Cash💸 Vouchers</strong>!",
             "link": "shopify://collections/all",
@@ -101,7 +102,6 @@
         "announcement_kgAEqt": {
           "type": "_announcement",
           "name": "t:names.announcement",
-          "disabled": true,
           "settings": {
             "text": "🎁 First time here? Claim your welcome treat with code <strong>NEWUXERGIFT</strong> at checkout 😉",
             "link": "",
