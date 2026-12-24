@@ -426,6 +426,14 @@
                 "buy_buttons_6p8c63"
               ]
             },
+            "koin_promotion_widget_6yEDFc": {
+              "type": "shopify://apps/koin/blocks/promotion_widget/02895843-ca31-4ee5-82a1-bfd81a36a58d",
+              "settings": {
+                "product": "{{closest.product}}",
+                "form": "",
+                "isStatic": false
+              }
+            },
             "product_recommendations_D6pHKQ": {
               "type": "product-recommendations",
               "name": "t:names.product_recommendations",
@@ -776,6 +784,7 @@
             "group_APf3Bc",
             "text_LbbLqQ",
             "group_dTHcXb",
+            "koin_promotion_widget_6yEDFc",
             "product_recommendations_D6pHKQ",
             "bloy_loyalty_rewards_bloy_point_caculator_pdp_qrCLkR",
             "text_MWq94z",
