@@ -168,6 +168,30 @@
         "type": "shopify://apps/koin/blocks/app-embed/02895843-ca31-4ee5-82a1-bfd81a36a58d",
         "disabled": false,
         "settings": {}
+      },
+      "2112324153941317907": {
+        "type": "shopify://apps/sfx-seasonal-effects/blocks/snow/3f2c0443-facd-4715-9387-dcceca132b78",
+        "disabled": false,
+        "settings": {
+          "count": 100,
+          "count_mobile": 50,
+          "selector": "",
+          "speed": 2.5,
+          "snow_color": "white",
+          "snow_shape": "real",
+          "snow_size": "normal",
+          "disable_mobile": true,
+          "only_selected_pages": true,
+          "page_home": true,
+          "page_product": false,
+          "page_collection": false,
+          "page_collections_list": false,
+          "page_pages": false,
+          "page_blog": false,
+          "page_cart": false,
+          "page_search": false,
+          "templates": ""
+        }
       }
     },
     "color_schemes": {
