@@ -171,7 +171,7 @@
       },
       "2112324153941317907": {
         "type": "shopify://apps/sfx-seasonal-effects/blocks/snow/3f2c0443-facd-4715-9387-dcceca132b78",
-        "disabled": false,
+        "disabled": true,
         "settings": {
           "count": 100,
           "count_mobile": 50,
