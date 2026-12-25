@@ -159,11 +159,6 @@
         "disabled": true,
         "settings": {}
       },
-      "18019488916112149550": {
-        "type": "shopify://apps/up-referrals/blocks/refup/6e9ea423-4db7-4e65-8a7b-a92d27629166",
-        "disabled": true,
-        "settings": {}
-      },
       "14591349720731162389": {
         "type": "shopify://apps/koin/blocks/app-embed/02895843-ca31-4ee5-82a1-bfd81a36a58d",
         "disabled": false,
@@ -192,6 +187,11 @@
           "page_search": false,
           "templates": ""
         }
+      },
+      "18019488916112149550": {
+        "type": "shopify://apps/up-referrals/blocks/refup/6e9ea423-4db7-4e65-8a7b-a92d27629166",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
